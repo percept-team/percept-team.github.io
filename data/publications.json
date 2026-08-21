@@ -1,5 +1,16 @@
 [
   {
+    "title": "Fairness-Aware Graph Representation Learning through Bias Disentanglement",
+    "authors": "Shuhan Liu, Zheyun Qin, Xuan Hou, Yining Wang, Ziwen Wang, Zhaohui Peng",
+    "venue": "IST 2026",
+    "year": "2026",
+    "highlight": "",
+    "thumbnail": "",
+    "tags": [
+      { "text": "Paper", "link": "#" }
+    ]
+  },
+  {
     "title": "SPOT: Spatiotemporal Prompt Optimization for Motion-Stabilized MLLM-Guided Video Segmentation",
     "authors": "Jiayi Fan, <strong>Zheyun Qin✉</strong>, Xiaoming Xi, Xiushan Nie, Yilong Yin",
     "venue": "CVPR 2026",
